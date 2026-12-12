@@ -244,6 +244,20 @@
       "cors": true
     },
     {
+      "name": "comss.one",
+      "endpoint": {
+        "protocol": "https:",
+        "host": "dns.comss.one"
+      },
+      "description": "Comss.one ad-blocking resolver.\nDNS with ad-blocking and anti-phishing filters, popular among Russian-speaking users.",
+      "country": "Russia",
+      "location": {
+        "lat": 55.7386,
+        "long": 37.6068
+      },
+      "filter": true
+    },
+    {
       "name": "controld-block-malware",
       "endpoint": {
         "protocol": "https:",
@@ -1990,17 +2004,6 @@
       },
       "filter": true,
       "log": true
-    },
-    {
-      "name": "doh-cleanbrowsing-adult",
-      "endpoint": {
-        "protocol": "https:",
-        "host": "doh.cleanbrowsing.org",
-        "cors": true
-      },
-      "description": "CleanBrowsing Adult Filter.\nAvailable through servers in multiple locations around the world.\nBlocks adult, pornographic and explicit sites. Allows proxy and VPN domains and mixed-content sites. Google and Bing are set to Safe Mode.\nOperated by CleanBrowsing. Service page: https://cleanbrowsing.org/filters/",
-      "filter": true,
-      "cors": true
     },
     {
       "name": "doh-crypto-sx",
