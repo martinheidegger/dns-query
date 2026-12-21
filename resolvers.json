@@ -187,11 +187,16 @@
       "name": "cloudflare",
       "endpoint": {
         "protocol": "https:",
-        "host": "162.159.36.1",
-        "ipv4": "162.159.36.1",
+        "host": "1.0.0.1",
+        "ipv4": "1.0.0.1",
         "cors": true
       },
       "description": "Cloudflare 1.1.1.1 public resolver.\nAvailable through servers in multiple locations around the world.\nNon-filtering.\nOperated by Cloudflare. Service page: https://developers.cloudflare.com/1.1.1.1/",
+      "country": "Australia",
+      "location": {
+        "lat": -33.494,
+        "long": 143.2104
+      },
       "cors": true
     },
     {
@@ -212,6 +217,21 @@
       "cors": true
     },
     {
+      "name": "cloudflare-ipv6",
+      "endpoint": {
+        "protocol": "https:",
+        "host": "dns.cloudflare.com",
+        "cors": true
+      },
+      "description": "Cloudflare 1.1.1.1 public resolver.\nAvailable through servers in multiple locations around the world.\nIPv6 endpoint. Non-filtering.\nOperated by Cloudflare. Service page: https://developers.cloudflare.com/1.1.1.1/",
+      "country": "United States",
+      "location": {
+        "lat": 37.751,
+        "long": -97.822
+      },
+      "cors": true
+    },
+    {
       "name": "cloudflare-security",
       "endpoint": {
         "protocol": "https:",
@@ -227,20 +247,6 @@
       },
       "filter": true,
       "cors": true
-    },
-    {
-      "name": "comss.one",
-      "endpoint": {
-        "protocol": "https:",
-        "host": "dns.comss.one"
-      },
-      "description": "Comss.one ad-blocking resolver.\nDNS with ad-blocking and anti-phishing filters, popular among Russian-speaking users.",
-      "country": "Russia",
-      "location": {
-        "lat": 55.7386,
-        "long": 37.6068
-      },
-      "filter": true
     },
     {
       "name": "controld-block-malware",
@@ -1235,6 +1241,21 @@
       "cors": true
     },
     {
+      "name": "dnscry.pt-doh-madrid-ipv4",
+      "endpoint": {
+        "protocol": "https:",
+        "host": "mad01.dnscry.pt",
+        "cors": true
+      },
+      "description": "dnscry.pt Madrid DoH resolver.\nIPv4 endpoint. Operated by dnscry.pt. No query logs, no intentional filtering, blocking, redirecting or rewriting, DNSSEC validation.\nhttps://www.dnscry.pt",
+      "country": "Spain",
+      "location": {
+        "lat": 40.4143,
+        "long": -3.7016
+      },
+      "cors": true
+    },
+    {
       "name": "dnscry.pt-doh-manchester-ipv4",
       "endpoint": {
         "protocol": "https:",
@@ -1929,8 +1950,8 @@
       "description": "DNSforge ad-blocking resolver.\nPublic resolver in Germany, running Pi-hole for ad blocking. Non-logging, supports DNSSEC. https://dnsforge.de\nMaintained by DNSforge. Service page: https://dnsforge.de/",
       "country": "Germany",
       "location": {
-        "lat": 51.2993,
-        "long": 9.491
+        "lat": 52.2998,
+        "long": 9.447
       },
       "filter": true,
       "cors": true
@@ -1943,10 +1964,10 @@
         "cors": true
       },
       "description": "DNSforge non-filtering resolver.\nPublic resolver in Germany. Non-logging, supports DNSSEC. https://dnsforge.de\nMaintained by DNSforge. Service page: https://dnsforge.de/",
-      "country": "Unknown",
+      "country": "Germany",
       "location": {
-        "lat": 47,
-        "long": 8
+        "lat": 51.2993,
+        "long": 9.491
       },
       "cors": true
     },
@@ -1957,6 +1978,22 @@
         "host": "dnslow.me"
       },
       "description": "dnslow.me privacy-first filtering resolver.\nOpen-source project with advertising and threat blocking. More info on the homepage (https://dnslow.me) and GitHub (https://github.com/PeterDaveHello/dnslow.me)",
+      "filter": true,
+      "log": true
+    },
+    {
+      "name": "dnspod",
+      "endpoint": {
+        "protocol": "https:",
+        "host": "120.53.53.53",
+        "ipv4": "120.53.53.53"
+      },
+      "description": "DNSPod Public DNS resolver.\nAvailable through servers in multiple locations.\nOperated by Tencent Cloud DNSPod for users in China. Overseas access to the free Public DNS service may be unreliable.\nHomepage: https://dnspod.cn\nWarning: GFW filtering rules are applied by this resolver.",
+      "country": "China",
+      "location": {
+        "lat": 34.7725,
+        "long": 113.7266
+      },
       "filter": true,
       "log": true
     },
@@ -2006,7 +2043,7 @@
       "endpoint": {
         "protocol": "https:",
         "host": "doh.ffmuc.net",
-        "ipv4": "185.150.99.255"
+        "ipv4": "5.1.66.255"
       },
       "description": "Freifunk Munich open resolver.\nOperated by Freifunk Munich with nodes in Germany. Non-logging, non-filtering, non-censoring.\nhttps://ffmuc.net/",
       "country": "Germany",
@@ -2063,10 +2100,10 @@
         "cors": true
       },
       "description": "Dremaxx Open resolver. Non-filtering, no logs, DNSSEC validation. Recursive.\nAvailable through servers in Zurich, Dusseldorf and Houston.\nResolves on its own (not a frontend to another public resolver). IPv4 endpoint.\nOperated by Yannick Dreher. Homepage: https://dremaxx.de/en/dns-resolvers",
-      "country": "New Zealand",
+      "country": "Belgium",
       "location": {
-        "lat": -36.8506,
-        "long": 174.7679
+        "lat": 51.2385,
+        "long": 5.1145
       },
       "cors": true
     },
@@ -2078,10 +2115,10 @@
         "cors": true
       },
       "description": "Dremaxx Family resolver. Blocks adult content, no logs, DNSSEC validation. Recursive.\nAvailable through servers in Zurich, Dusseldorf and Houston.\nBlocks about 489,000 adult domains (OISD NSFW list, refreshed hourly); no ad, tracker or malware filtering. IPv4 endpoint.\nBlocked names are rewritten, so clients validating DNSSEC themselves get SERVFAIL for blocked signed domains.\nOperated by Yannick Dreher. Homepage: https://dremaxx.de/en/dns-resolvers",
-      "country": "New Zealand",
+      "country": "Saudi Arabia",
       "location": {
-        "lat": -36.8506,
-        "long": 174.7679
+        "lat": 25,
+        "long": 45
       },
       "filter": true,
       "cors": true
